@@ -591,13 +591,13 @@
       },
       "freshness": {
         "status": "current",
-        "changed_at": "2026-10-24",
+        "changed_at": "2026-12-01",
         "sources": {
           "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-subscriptions": {
-            "changed_at": "2026-10-24",
+            "changed_at": "2026-12-01",
             "http_status": 200,
             "ms_date": "2025-12-19T00:00:00Z",
-            "updated_at": "2026-10-01T01:04:00Z",
+            "updated_at": "2026-12-01T01:03:00Z",
             "latest_hash": "sha256:465fc97aef8ca0898375530faa40a2a3bfc5a09100ce94e1fb185e6bd0a24bdc",
             "reviewed_hash": "sha256:465fc97aef8ca0898375530faa40a2a3bfc5a09100ce94e1fb185e6bd0a24bdc"
           },
