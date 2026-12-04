@@ -163,8 +163,8 @@
     "azurerm": {
       "namespace": "hashicorp",
       "name": "azurerm",
-      "latest_version": "5.15.0",
-      "changed_at": "2026-11-24",
+      "latest_version": "5.16.0",
+      "changed_at": "2026-12-04",
       "docs_url": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs"
     },
     "azuread": {
@@ -5673,7 +5673,7 @@
       },
       "freshness": {
         "status": "current",
-        "changed_at": "2026-11-04",
+        "changed_at": "2026-12-04",
         "sources": {
           "https://learn.microsoft.com/azure/devops/user-guide/what-is-azure-devops": {
             "changed_at": "2026-11-04",
@@ -5686,9 +5686,9 @@
           "https://learn.microsoft.com/azure/devops/pipelines/licensing/concurrent-jobs": {
             "http_status": 200,
             "ms_date": "2026-06-19T00:00:00Z",
-            "updated_at": "2026-11-03T19:17:00Z",
+            "updated_at": "2026-12-03T16:05:00Z",
             "latest_hash": "sha256:fd3702535375a00337a3d8d1b060335cd0dfa71eda0e2b2c34f3bf86dc9a04b6",
-            "changed_at": "2026-11-04",
+            "changed_at": "2026-12-04",
             "reviewed_hash": "sha256:fd3702535375a00337a3d8d1b060335cd0dfa71eda0e2b2c34f3bf86dc9a04b6"
           }
         }
