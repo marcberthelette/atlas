@@ -4624,14 +4624,14 @@
       },
       "freshness": {
         "status": "stale",
-        "changed_at": "2026-11-23",
+        "changed_at": "2026-12-09",
         "sources": {
           "https://learn.microsoft.com/azure/postgresql/flexible-server/overview": {
-            "changed_at": "2026-11-23",
+            "changed_at": "2026-12-09",
             "http_status": 200,
             "ms_date": "2026-01-09T00:00:00Z",
             "updated_at": "2026-11-18T07:10:00Z",
-            "latest_hash": "sha256:33cde9f2d6897da72265c22d80449fec84ed60dd58474180161c8395eb6de9a3",
+            "latest_hash": "sha256:97e75ecd747bc293a8513dc30ca70605806ab32d56b08a3a927e30487a559a38",
             "reviewed_hash": "sha256:844e50c5f134168ca048bc2c2c056dc853c3d405c60d2f219c382c7fac2532ed"
           }
         }
