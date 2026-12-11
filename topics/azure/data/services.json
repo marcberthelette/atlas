@@ -269,7 +269,7 @@
       },
       "freshness": {
         "status": "stale",
-        "changed_at": "2026-11-19",
+        "changed_at": "2026-12-11",
         "sources": {
           "https://learn.microsoft.com/entra/fundamentals/how-to-find-tenant": {
             "changed_at": "2026-10-24",
@@ -291,8 +291,8 @@
             "http_status": 200,
             "ms_date": "2026-10-07T00:00:00Z",
             "updated_at": "2026-11-17T08:34:00Z",
-            "latest_hash": "sha256:e404e9b1bca5ff9a26561c5bd440e007d84e6d92174802fc7610ccd8a86677d8",
-            "changed_at": "2026-11-19",
+            "latest_hash": "sha256:5704702ee544a25d5f7431c92330e891d4a5f4dbf3500ffcf89d04bd8a03daf3",
+            "changed_at": "2026-12-11",
             "reviewed_hash": "sha256:e762247b342233d6707e4583038cfa85ff116f463784ec880918dc1888d75400"
           }
         }
@@ -794,7 +794,7 @@
       },
       "freshness": {
         "status": "stale",
-        "changed_at": "2026-11-19",
+        "changed_at": "2026-12-11",
         "sources": {
           "https://learn.microsoft.com/entra/fundamentals/whatis": {
             "changed_at": "2026-10-24",
@@ -808,8 +808,8 @@
             "http_status": 200,
             "ms_date": "2026-10-07T00:00:00Z",
             "updated_at": "2026-11-17T08:34:00Z",
-            "latest_hash": "sha256:e404e9b1bca5ff9a26561c5bd440e007d84e6d92174802fc7610ccd8a86677d8",
-            "changed_at": "2026-11-19",
+            "latest_hash": "sha256:5704702ee544a25d5f7431c92330e891d4a5f4dbf3500ffcf89d04bd8a03daf3",
+            "changed_at": "2026-12-11",
             "reviewed_hash": "sha256:e762247b342233d6707e4583038cfa85ff116f463784ec880918dc1888d75400"
           }
         }
@@ -918,7 +918,7 @@
       },
       "freshness": {
         "status": "stale",
-        "changed_at": "2026-11-26",
+        "changed_at": "2026-12-11",
         "sources": {
           "https://learn.microsoft.com/azure/role-based-access-control/overview": {
             "changed_at": "2026-11-26",
@@ -932,8 +932,8 @@
             "http_status": 200,
             "ms_date": "2026-10-07T00:00:00Z",
             "updated_at": "2026-11-17T08:34:00Z",
-            "latest_hash": "sha256:e404e9b1bca5ff9a26561c5bd440e007d84e6d92174802fc7610ccd8a86677d8",
-            "changed_at": "2026-11-19",
+            "latest_hash": "sha256:5704702ee544a25d5f7431c92330e891d4a5f4dbf3500ffcf89d04bd8a03daf3",
+            "changed_at": "2026-12-11",
             "reviewed_hash": "sha256:e762247b342233d6707e4583038cfa85ff116f463784ec880918dc1888d75400"
           }
         }
@@ -1030,7 +1030,7 @@
       },
       "freshness": {
         "status": "stale",
-        "changed_at": "2026-11-19",
+        "changed_at": "2026-12-11",
         "sources": {
           "https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/overview": {
             "changed_at": "2026-10-24",
@@ -1044,8 +1044,8 @@
             "http_status": 200,
             "ms_date": "2026-10-07T00:00:00Z",
             "updated_at": "2026-11-17T08:34:00Z",
-            "latest_hash": "sha256:e404e9b1bca5ff9a26561c5bd440e007d84e6d92174802fc7610ccd8a86677d8",
-            "changed_at": "2026-11-19",
+            "latest_hash": "sha256:5704702ee544a25d5f7431c92330e891d4a5f4dbf3500ffcf89d04bd8a03daf3",
+            "changed_at": "2026-12-11",
             "reviewed_hash": "sha256:e762247b342233d6707e4583038cfa85ff116f463784ec880918dc1888d75400"
           }
         }
@@ -3130,13 +3130,13 @@
       },
       "freshness": {
         "status": "current",
-        "changed_at": "2026-10-26",
+        "changed_at": "2026-12-11",
         "sources": {
           "https://learn.microsoft.com/azure/container-registry/container-registry-intro": {
-            "changed_at": "2026-10-24",
+            "changed_at": "2026-12-11",
             "http_status": 200,
             "ms_date": "2026-02-11T00:00:00Z",
-            "updated_at": "2026-06-12T06:03:00Z",
+            "updated_at": "2026-12-11T07:04:00Z",
             "latest_hash": "sha256:4180506a08b0beb3de2ba62dfe69c06139855254a9477251d1ade48db359a3a7",
             "reviewed_hash": "sha256:4180506a08b0beb3de2ba62dfe69c06139855254a9477251d1ade48db359a3a7"
           },
